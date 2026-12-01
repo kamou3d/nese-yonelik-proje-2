@@ -187,4 +187,4 @@ mvn test
 
 ## Grup Üyeleri
 
-- *(Grup üyelerinin ad-soyad ve öğrenci numaralarını buraya ekleyiniz — en fazla 3 kişi)*
+- *Samet ARTAN - 1250505062*
